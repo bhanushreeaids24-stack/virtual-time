@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Virtual Time Capsule</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Virtual Time Capsule</h1>
+
+<div class="form">
+<label>Name:</label>
+<input type="text" id="name">
+
+<label>Message:</label>
+<textarea id="message"></textarea>
+
+<label>Reveal Date:</label>
+<input type="datetime-local" id="date">
+
+<button onclick="saveCapsule()">Create Capsule</button>
+</div>
+
+<h2 id="countdown"></h2>
+
+<div id="capsuleContent" style="display:none;">
+<h2 id="displayName"></h2>
+<p id="displayMessage"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
